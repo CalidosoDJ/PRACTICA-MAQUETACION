@@ -1,0 +1,81 @@
+body{
+    background-color: white;
+}
+.logo{
+    border-radius: 5px;
+    
+}
+.nav{
+    background-color: rgb(29, 29, 91);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+.menu{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 18px;
+}
+.region{
+    margin-left: 100px;
+    margin-right: 50px;
+    cursor: pointer;
+}
+.planes{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 4px;
+}
+.notificacion{
+    margin-left: 50px;
+    cursor: pointer;
+}
+.user{
+    margin-left: 40px;
+    margin: 10px;
+    cursor: pointer;
+}
+h1{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 120px;
+}
+h5{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    cursor: pointer;
+
+}
+h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+.search{
+    display: flex;
+    align-content: center;
+    margin-left: 250px;
+    margin-top: 100px;
+}
+.search select{
+    border: none;
+    background-color: rgb(240, 240, 240);
+    border-radius: 3px;
+    padding: 5px;
+    margin: 2px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px 15px;
+}
+.search input{
+    width: 500px;
+    padding: 10px 15px;
+    background: transparent;
+    font-size: 14px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 2px;
+}
+.search button{
+    background: rgb(49, 209, 103);
+    padding: 10px 15px;
+    border-radius: 3px;
+    display: flex;
+}

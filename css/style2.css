@@ -1,0 +1,56 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(197, 255, 71);
+    margin: 2px;
+    border-radius: 6px;
+    text-align: center;
+
+}
+nav{
+    width: 100%;
+    height: 40px;
+    background-color:rgb(22, 67, 67);
+    margin: 5px;
+    border-radius: 6px;
+    text-align: center;
+}
+main{
+    display: flex;
+    width: 100%;
+}
+
+article{
+    width: 75%;
+    height:550px;
+    background-color: rgb(12, 141, 98);
+    border-radius: 6px;
+    text-align: center;
+}
+section{
+    width: 96%;
+    height: 490px;
+    background-color: rgba(2, 82, 38, 0.733);
+    margin: 10px;
+    border-radius: 3px;
+    text-align: center;
+}
+aside{
+    width: 25%;
+    height: 550px;
+    background-color: rgb(213, 62, 62);
+    border-radius: 3px;
+    margin: 5px;
+    text-align: center;
+    display: grid; place-items: center;
+}
+footer{
+    background-color: rgb(49, 49, 149);
+    border-radius: 3px;
+    height: 40px;
+    width: 100%;
+    text-align: center;
+}
